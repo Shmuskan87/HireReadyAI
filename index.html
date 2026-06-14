@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HireReady AI is a resume analyzer and interview preparation dashboard for placement-ready students."
+    />
+    <title>HireReady AI</title>
+    <script>
+      window.addEventListener('error', function (event) {
+        var root = document.getElementById('root');
+        if (!root) return;
+        root.innerHTML =
+          '<div style="min-height:100vh;padding:32px;font-family:Arial,sans-serif;color:#d4dde6;background:#05070a;">' +
+          '<h1 style="margin:0 0 12px;">HireReady AI could not start</h1>' +
+          '<p style="margin:0 0 8px;">Browser error:</p>' +
+          '<pre style="white-space:pre-wrap;background:#111821;border:1px solid rgba(200,205,211,0.24);padding:16px;border-radius:8px;">' +
+          String(event.message || 'Unknown error') +
+          '</pre>' +
+          '</div>';
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div style="min-height:100vh;padding:32px;font-family:Arial,sans-serif;color:#d4dde6;background:#05070a;">
+        Loading HireReady AI...
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
